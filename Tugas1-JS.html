@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas 1 - JavaScript</title>
+  </head>
+  <body>
+
+    <h1>Perhitungan Luas Bangun Datar</h1>
+
+    <script>
+      // Menghitung luas dari persegi panjang, bujur sangkar dan segitiga menggunakan variabel dan operator.
+
+      // luas pesergi panjang
+      let panjang = 15;
+      let lebar = 21;
+      let luas_pp = panjang * lebar; // luas_pp adalah variabel yang menyimpan nilai dari perkalian panjang dan lebar, yaitu untuk menghitung luas pesergi panjang
+      document.write("<br><br>");
+      document.write(
+        "Luas dari pesergi panjang dengan panjang " +
+          panjang +
+          " cm dan lebar " +
+          lebar +
+          " cm adalah " +
+          luas_pp +
+          " cm<sup>2</sup>" // <sup><sup> ini gunanya untuk membuat angka 2 menjadi superscript di html
+      );
+
+      document.write("<br><br><br>");
+
+      // luas bujur sangkar (pesergi)
+      let sisi = 9;
+      let luas_bujur_sangkar = sisi * sisi; // luas_bujur_sangkar adalah variabel untuk menyimpan hasi dari perkalian sisi kali sisi yang merupakan rumus dari luas bujur sangkar
+      document.write(
+        "Luas dari bujur sangkar dengan panjang sisi " +
+          sisi +
+          " cm adalah " +
+          luas_bujur_sangkar +
+          " cm<sup>2</sup>" // <sup><sup> ini gunanya untuk membuat angka 2 menjadi superscript di html
+      );
+
+      document.write("<br><br><br>");
+
+      // luas segitiga
+      let alas = 20;
+      let tinggi = 14;
+
+      // Menghitung luas segitiga dengan 0.5 (sama dengan 1/2 × alas × tinggi)
+      let luas_segitiga = 0.5 * alas * tinggi; // nilai 0.5 ini adalah bentuk desimal dari 1/2
+      
+      // Cara lain menghitung luas segitiga: (alas × tinggi) ÷ 2
+      let luas_segitiga_2 = (alas * tinggi) / 2; 
+      document.write(
+        "Luas dari segitiga dengan alas " +
+          alas +
+          " cm dan tinggi " +
+          tinggi +
+          " cm adalah " +
+          luas_segitiga +
+          " cm<sup>2</sup>" // <sup><sup> ini gunanya untuk membuat angka 2 menjadi superscript di html
+      );
+      document.write("<br>");
+      document.write("Luas segitiga (dengan cara kedua) : " + luas_segitiga_2 + " cm<sup>2</sup>");
+    </script>
+  </body>
+</html>
